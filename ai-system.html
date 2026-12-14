@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="CFL HOUSING CORP AI-directed real-time system presentation: solicitation, response, validity analysis, project and unit accounting, operations control, instant reporting, and human-approved controls." />
+<meta property="og:title" content="CFL HOUSING CORP — AI-Directed Real-Time System" />
+<meta property="og:description" content="An AI-directed system, working in real time. View the 17-slide presentation or download it." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://cflhousingcorp.org/assets/ai-system/slide-01.webp" />
+<meta name="theme-color" content="#162e4d" />
+<link rel="icon" href="data:," />
+<title>CFL HOUSING CORP — AI-Directed Real-Time System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--bg-soft:#f4f1ea;--bg-card:#fff;--ink:#152238;--ink-2:#33415c;--muted:#5b6a84;--line:#e3ddd0;--line-strong:#d4cdbd;--navy:#162e4d;--navy-2:#1e3f66;--navy-deep:#0f2238;--gold:#a96f24;--gold-dark:#7a4d12;--gold-soft:#fdf3e3;--radius:16px;--shadow:0 12px 32px rgba(22,46,77,.14);--wrap:1180px}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1622;--bg-soft:#131e2f;--bg-card:#17243a;--ink:#eef1f6;--ink-2:#c8d2e3;--muted:#9aa8bd;--line:#2a3850;--line-strong:#354763;--navy:#0b1626;--gold-soft:#2a2113}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:"Public Sans",system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16.5px}
+h1,h2,h3{font-family:"Lora",Georgia,serif;line-height:1.1;margin:0}h1{font-size:clamp(2.2rem,5vw,3.5rem)}h2{font-size:clamp(1.7rem,3.4vw,2.3rem)}a{color:var(--navy-2)}@media(prefers-color-scheme:dark){a{color:#8fb8e8}}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 20px}
+.topbar{background:var(--navy-deep);color:#fff;font-size:.84rem}.topbar-in{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:7px 0;white-space:nowrap;overflow:hidden}.topbar a{color:#fff;text-decoration:none;font-weight:700}
+@media(max-width:640px){.topbar .tb-left{display:none}.topbar-in{justify-content:center}}
+header.site{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 0;min-height:64px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}.mark{width:42px;height:42px;background:var(--navy);color:#fff;display:grid;place-items:center;border-radius:9px;font-family:"Lora",serif;font-weight:700}
+.brand b{display:block;font-size:.98rem;letter-spacing:.05em;line-height:1}.brand small{display:block;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:3px;font-weight:700}
+.links{display:flex;gap:2px;align-items:center;flex-wrap:wrap}.links a{text-decoration:none;color:var(--ink-2);font-weight:600;font-size:.92rem;padding:9px 11px;border-radius:8px;min-height:40px;display:inline-flex;align-items:center}
+.links a:hover,.links a[aria-current]{background:var(--bg-soft);color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:11px 20px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-size:.96rem;background:none;color:inherit;font-family:inherit}
+.btn-primary{background:var(--navy);color:#fff!important}.btn-gold{background:var(--gold);color:#fff!important}.btn-outline{border-color:var(--line-strong);color:var(--ink)!important;background:var(--bg-card)}
+.hero{padding:clamp(28px,4vw,48px) 0 8px;background:linear-gradient(180deg,var(--bg-soft),var(--bg))}
+.eyebrow{display:inline-block;background:var(--gold-soft);border:1px solid color-mix(in srgb,var(--gold) 32%,transparent);color:var(--gold-dark);padding:6px 12px;border-radius:999px;font-size:.8rem;font-weight:700}
+@media(prefers-color-scheme:dark){.eyebrow{color:#f0c27a}}
+.hero h1{margin-top:14px;max-width:16em}.lead{font-size:1.12rem;color:var(--ink-2);max-width:44em;margin:14px 0 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
+section{padding:clamp(32px,5vw,56px) 0}
+.viewer{background:var(--navy-deep);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px;color:#fff}
+.stage{position:relative;border-radius:10px;overflow:hidden;background:#0b1626;touch-action:pan-y}
+.stage img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:contain}
+.controls{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px;flex-wrap:wrap}
+.controls .btn{min-height:48px;min-width:112px}
+.counter{font-weight:800;letter-spacing:.04em}
+.progress{height:6px;background:rgba(255,255,255,.18);border-radius:99px;margin-top:12px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--gold);width:5.88%;transition:width .2s ease}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin-top:16px}
+.thumbs button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;background:none}
+.thumbs button[aria-current="true"]{border-color:var(--gold)}
+.thumbs img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:var(--bg-card);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px}.card p{color:var(--ink-2);margin:8px 0 0}
+.cta{background:var(--navy);color:#fff;border-radius:var(--radius);padding:28px}.cta p{color:#cbd6e6;max-width:46em}.cta .actions{margin-bottom:0}
+footer{background:var(--navy-deep);color:#d6deeb;padding:34px 0 24px;font-size:.91rem}footer a{color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap topbar-in"><span class="tb-left">Florida 501(c)(3) nonprofit · Melbourne, Florida · Est. 2007</span><span><a href="tel:+13217774663">☎ 321-777-4663</a> &nbsp; <a href="mailto:cflhousingcorp@gmail.com">cflhousingcorp@gmail.com</a></span></div></div>
+<header class="site"><div class="wrap nav">
+<a class="brand" href="/cfl-housing-corp.html" aria-label="CFL Housing Corp — home"><span class="mark">CFL</span><span><b>CFL HOUSING CORP</b><small>Affordable Housing · Florida</small></span></a>
+<nav class="links" aria-label="Main">
+<a href="/cfl-housing-corp.html#about">About</a><a href="/cfl-housing-corp.html#what-we-do">What We Do</a><a href="/ai-system.html" aria-current="page">AI System</a><a href="/cfl-housing-corp.html#owners">For Owners</a><a href="/cfl-housing-corp.html#contact">Contact Us</a>
+</nav></div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<span class="eyebrow">Presentation · 17 slides</span>
+<h1>An AI-directed system, working in real time</h1>
+<p class="lead">CFL HOUSING CORP is a 501(c)(3) long-term owner-operator. Our AI-directed real-time system is already in effect and ready for implementation on projects — solicitation, response, validity analysis, accounting, operations control, and instant reporting, with human approval for consequential acts. Authorized users can access reporting and controls 24/7 from anywhere in the world with an internet connection.</p>
+<div class="actions">
+<a class="btn btn-gold" href="#viewer">View the presentation ↓</a>
+<a class="btn btn-outline" href="/assets/cfl-ai-real-time-system-presentation.pdf" download>Download PDF</a>
+<a class="btn btn-outline" href="/assets/cfl-ai-real-time-system-presentation.pptx" download>Download PowerPoint</a>
+</div>
+</div></div>
+
+<section id="viewer" aria-label="Presentation viewer"><div class="wrap">
+<div class="viewer">
+<div class="stage" id="stage">
+<img id="slideImg" src="/assets/ai-system/slide-01.webp" alt="Slide 1 of 17: An AI-directed system, working in real time — CFL HOUSING CORP" width="1280" height="720" fetchpriority="high">
+</div>
+<div class="progress" aria-hidden="true"><i id="bar"></i></div>
+<div class="controls">
+<button class="btn btn-outline" id="prevBtn" type="button" aria-label="Previous slide">← Previous</button>
+<span class="counter" id="counter" role="status" aria-live="polite">Slide 1 of 17</span>
+<button class="btn btn-gold" id="nextBtn" type="button" aria-label="Next slide">Next →</button>
+</div>
+<p style="margin:10px 2px 0;font-size:.9rem;color:#cbd6e6">Use the buttons, your arrow keys, or swipe on the slide.</p>
+</div>
+<div class="thumbs" id="thumbs" aria-label="Choose a slide"></div>
+<noscript><p>JavaScript is off, so the viewer controls will not work. <a href="/assets/cfl-ai-real-time-system-presentation.pdf">Download the PDF presentation</a> instead.</p></noscript>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<h2>What the system does</h2>
+<div class="grid">
+<div class="card"><h3>Market solicitation &amp; response</h3><p>Targeted outreach to owners, brokers, lenders, housing authorities, developers, and public agencies — with receipt tracking, follow-up timing, automatic classification of replies, and missing items identified immediately. No offer, price, contract, or money commitment without authorized human approval.</p></div>
+<div class="card"><h3>Validity &amp; accounting</h3><p>Real trailing income and expenses are required; seller projections are separated from verified actuals. Debit/credit postings run by project, building, and unit, with budget-versus-actual, variance alerts, and an audit trail.</p></div>
+<div class="card"><h3>Operations &amp; instant reporting</h3><p>Authorized users only, role-based access, exceptions routed to a human decision-maker. Live totals, charts, and graphs by project, unit, market, and portfolio — clarity, transparency, immediacy, safety, and security.</p></div>
+</div>
+<p style="color:var(--ink-2);max-width:52em;margin-top:22px">Young, talented, technology-savvy staff working with experienced leadership. Internal operating detail is shown only to a serious counterpart on request.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="cta">
+<h2>We fit the system — let us in.</h2>
+<p>Have a property, a lending program, or a partnership that fits? Respond directly — we answer plainly.</p>
+<div class="actions">
+<a class="btn btn-gold" href="mailto:cflhousingcorp@gmail.com?subject=CFL%20AI-directed%20real-time%20system%20—%20inquiry">Email cflhousingcorp@gmail.com</a>
+<a class="btn btn-outline" href="tel:+13217774663">Call 321-777-4663</a>
+<a class="btn btn-outline" href="/cfl-housing-corp.html#contact">Contact form</a>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><strong style="color:#fff">CFL HOUSING CORP</strong> · 720 Green Valley Lane, Melbourne, FL 32940 · <a href="tel:+13217774663">321-777-4663</a> · <a href="mailto:cflhousingcorp@gmail.com">cflhousingcorp@gmail.com</a></p>
+<p>© 2026 CFL HOUSING CORP. A 501(c)(3) nonprofit organization. Equal Housing Opportunity. This site collects no data and sets no tracking cookies.</p>
+</div></footer>
+
+<script>
+(function(){
+var total=17, cur=1;
+var img=document.getElementById('slideImg'), counter=document.getElementById('counter'), bar=document.getElementById('bar');
+var prev=document.getElementById('prevBtn'), next=document.getElementById('nextBtn'), thumbs=document.getElementById('thumbs'), stage=document.getElementById('stage');
+function pad(n){return (n<10?'0':'')+n;}
+function src(n){return '/assets/ai-system/slide-'+pad(n)+'.webp';}
+for(var i=1;i<=total;i++){
+  (function(n){
+    var b=document.createElement('button'); b.type='button';
+    b.setAttribute('aria-label','Go to slide '+n+' of '+total);
+    if(n===1)b.setAttribute('aria-current','true');
+    var t=document.createElement('img'); t.src=src(n); t.alt=''; t.loading='lazy'; t.width=208; t.height=117;
+    b.appendChild(t); b.addEventListener('click',function(){show(n);});
+    thumbs.appendChild(b);
+  })(i);
+}
+function show(n){
+  cur=Math.max(1,Math.min(total,n));
+  img.src=src(cur);
+  img.alt='Slide '+cur+' of '+total+' of the CFL HOUSING CORP AI-directed real-time system presentation';
+  counter.textContent='Slide '+cur+' of '+total;
+  bar.style.width=(cur/total*100)+'%';
+  prev.disabled=(cur===1); next.disabled=(cur===total);
+  prev.style.opacity=prev.disabled?.45:1; next.style.opacity=next.disabled?.45:1;
+  var btns=thumbs.children;
+  for(var j=0;j<btns.length;j++){ if(j===cur-1)btns[j].setAttribute('aria-current','true'); else btns[j].removeAttribute('aria-current'); }
+  if(cur<total){var pre=new Image(); pre.src=src(cur+1);}
+  try{history.replaceState(null,'','#slide-'+cur);}catch(e){}
+}
+prev.addEventListener('click',function(){show(cur-1);});
+next.addEventListener('click',function(){show(cur+1);});
+document.addEventListener('keydown',function(e){
+  if(e.key==='ArrowLeft')show(cur-1);
+  else if(e.key==='ArrowRight'||e.key===' ') { if(document.activeElement===document.body||document.activeElement===stage){e.preventDefault();show(cur+1);} }
+});
+var startX=null;
+stage.addEventListener('touchstart',function(e){startX=e.changedTouches[0].clientX;},{passive:true});
+stage.addEventListener('touchend',function(e){
+  if(startX===null)return;
+  var dx=e.changedTouches[0].clientX-startX; startX=null;
+  if(Math.abs(dx)>40)show(cur+(dx<0?1:-1));
+},{passive:true});
+var m=(location.hash||'').match(/slide-(\d+)/);
+show(m?parseInt(m[1],10):1);
+})();
+</script>
+</body>
+</html>
